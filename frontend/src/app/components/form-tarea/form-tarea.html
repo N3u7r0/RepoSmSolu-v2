@@ -1,0 +1,12 @@
+<form class="formulario p-1 w-auto ">
+
+  <input
+    #refInput
+    type="text"
+    size="40"
+    placeholder="proxima tarea..."
+    [value]="inputTarea()"
+    (input)="inputTarea.set(refInput.value)"
+  />
+  <button class="ms-3" type="button" [disabled]="btnDisable()" (click)="guardarTarea()">Enviar</button>
+</form>

@@ -1,0 +1,8 @@
+backend: se ajusto el controlador que manejaba el path porque le faltaba traer lo que contenía el body (@RequestBody). El resto funcionaba perfecto.
+
+frontend: se termino app con lo solicitado, aunque el botón actualizar es innecesario porque la lógica del servicio actualiza la tabla cuando sufre un cambio.
+
+Aunque no termine la consigna a tiempo, quería entregarlo completo para que puedas ver como seria el proyecto si lo terminaba, aunque se que no cumpli con las expectativas te agradezco nuevamente por darme la oportunidad de asistir a la prueba técnica.
+
+Muchas gracias!
+Atte: Brian Sabatini

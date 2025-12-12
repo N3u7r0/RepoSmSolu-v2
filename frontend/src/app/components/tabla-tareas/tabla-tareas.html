@@ -1,0 +1,33 @@
+<div class="container w-max d-flex justify-content-center">
+  <table class="table table-striped  table-dark table-hover border border-secondary m-4  w-50  text-center" >
+    <thead>
+      <tr class="table-warning">
+        <th scope="col">X</th>
+        <th scope="col">Tarea</th>
+        <th scope="col">acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      @if(tareas.length===0){
+      <tr>
+        <td colspan="3"  scope="row">
+          <p class="text-center">No hay tareas</p>
+        </td>
+      </tr>
+      } @else { @for(tarea of tareas; track tarea.id){
+      <tr>
+        <td>
+          <Input #refCheck type="checkbox" [checked]="tarea.cumplido" (change)="checkTarea(tarea)"/>
+        </td>
+        <td>
+          <p>{{ tarea.tarea }}</p>
+        </td>
+        <td >
+          <button (click)="borrarTarea(tarea)">Eliminar</button>
+        </td>
+      </tr>
+      } }
+    </tbody>
+  </table>
+
+</div>
